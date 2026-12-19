@@ -1,0 +1,234 @@
+.page {
+  padding-top: 32px;
+}
+
+.page > :global(.page-head) { margin-bottom: 36px; }
+.page > :global(.page-head) h1 { font-size: 32px; letter-spacing: -.7px; }
+.page > :global(.page-head) p { font-size: 14px; }
+.page > :global(.page-head) a { height: 44px; padding: 0 18px; font-size: 13px; }
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.emissionsCard,
+.coverageCard {
+  min-height: 188px;
+  padding: 24px 23px;
+  border: 1px solid #e3e7e1;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.emissionsCard > span { color: #737d75; font-size: 14px; }
+
+.emissionsValue {
+  margin-top: 25px;
+  color: #183d32;
+  font-size: 52px;
+  line-height: 1;
+  letter-spacing: -1.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.emissionsValue small {
+  margin-left: 10px;
+  color: #737d75;
+  font-size: 18px;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+
+.emissionsCard p,
+.coverageCard > p {
+  margin: 22px 0 0;
+  color: #737d75;
+  font-size: 11px;
+}
+
+.coverageCard {
+  background: #f2f7f2;
+  border-color: #e0e8df;
+}
+
+.coverageCard h2 {
+  margin: 0;
+  color: #183d32;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.coverageLine {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.coverageLine strong {
+  color: #183d32;
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.coverageLine span {
+  color: #737d75;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.coverageCard > p { margin-top: 27px; }
+
+.chartPanel {
+  min-height: 243px;
+  margin-top: 24px;
+  padding: 21px 23px 17px;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.chartPanel h2,
+.comparison :global(.table-top h2) {
+  margin: 0;
+  color: #202923;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.chartPanel > p {
+  margin: 9px 0 0;
+  color: #737d75;
+  font-size: 11px;
+}
+
+.barChart {
+  height: 158px;
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  align-items: stretch;
+  gap: 20px;
+  padding: 0 4px;
+  margin-top: 1px;
+}
+
+.barItem {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: 20px minmax(0, 1fr) 22px;
+  justify-items: center;
+  color: #202923;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.barSpace {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.barSpace i {
+  display: block;
+  width: min(90px, 72%);
+  min-height: 7px;
+  border-radius: 14px;
+}
+
+.barItem small {
+  width: 100%;
+  overflow: hidden;
+  padding-top: 7px;
+  color: #737d75;
+  font-size: 10px;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chartEmpty { padding: 55px 0 30px; color: #737d75; font-size: 12px; text-align: center; }
+
+.comparison {
+  margin-top: 24px;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.comparison :global(.table-top) { min-height: 58px; padding: 17px 22px 8px; border-bottom: 0; }
+.comparison :global(th) { padding: 11px 22px; background: #fff; color: #737d75; font-size: 10px; font-weight: 500; letter-spacing: 0; text-transform: none; }
+.comparison :global(td) { padding: 12px 22px; border-top: 0; font-size: 11px; }
+.comparison :global(td:first-child) { min-width: 190px; }
+.comparison :global(td:first-child) a { display: block; color: #202923; }
+.comparison :global(td:first-child) a:hover { color: #347a59; }
+.comparison :global(td:first-child) small { display: block; margin-top: 4px; color: #737d75; font-size: 10px; }
+
+.dataStatus { color: #34845a; font-size: 10px; }
+.incomplete { color: #a06b2c; }
+
+.tableFooter {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 18px;
+  border-top: 1px solid #e6e9e3;
+  color: #737d75;
+  font-size: 11px;
+}
+
+.tableFooter > div { display: flex; gap: 8px; }
+.tableFooter button { height: 36px; padding: 0 11px; font-size: 11px; }
+.tableFooter button:disabled { color: #a1aaa2; background: #f9faf7; cursor: default; }
+
+.disclaimer {
+  margin-top: 23px;
+  padding: 15px 19px;
+  border: 1px solid #dfe8ee;
+  border-radius: 13px;
+  background: #eaf1f6;
+  color: #477b9b;
+}
+
+.disclaimer strong { font-size: 12px; font-weight: 600; }
+.disclaimer p { margin: 8px 0 0; font-size: 11px; line-height: 1.5; }
+
+@media (max-width: 1100px) {
+  .summary { gap: 16px; }
+  .coverageLine { grid-template-columns: 100px minmax(0, 1fr); gap: 12px; }
+  .comparison :global(th), .comparison :global(td) { padding-left: 14px; padding-right: 14px; }
+}
+
+@media (max-width: 760px) {
+  .page { padding-top: 24px; }
+  .page > :global(.page-head) { margin-bottom: 22px; }
+  .page > :global(.page-head) h1 { font-size: 25px; }
+  .page > :global(.page-head) a { height: 38px; padding: 0 11px; font-size: 11px; }
+  .summary { grid-template-columns: 1fr; gap: 10px; }
+  .emissionsCard, .coverageCard { min-height: 150px; padding: 18px; }
+  .emissionsValue { margin-top: 19px; font-size: 40px; }
+  .emissionsValue small { font-size: 14px; }
+  .coverageLine { grid-template-columns: 100px minmax(0, 1fr); }
+  .coverageLine strong { font-size: 32px; }
+  .coverageCard > p { margin-top: 19px; }
+  .chartPanel { min-height: 220px; margin-top: 14px; padding: 17px 14px; }
+  .barChart { height: 145px; gap: 8px; }
+  .barSpace i { width: 70%; }
+  .barItem small { font-size: 8px; }
+  .comparison { margin-top: 14px; }
+  .comparison :global(.table-wrap) { overflow-x: auto; }
+  .comparison :global(th), .comparison :global(td) { padding: 11px; }
+  .tableFooter { align-items: flex-start; flex-direction: column; padding: 12px; font-size: 10px; }
+  .tableFooter > div { width: 100%; justify-content: space-between; }
+  .disclaimer { margin-top: 14px; padding: 13px; }
+  .disclaimer p { font-size: 10px; }
+}

@@ -1,0 +1,154 @@
+.page { padding-top: 32px; }
+.page > :global(.page-head) { margin-bottom: 36px; }
+.page > :global(.page-head) h1 { font-size: 32px; letter-spacing: -.7px; }
+.page > :global(.page-head) p { font-size: 14px; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.settingsNav {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 15px 11px;
+  border: 1px solid #e3e7e1;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.settingsNav button {
+  min-height: 48px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: #737d75;
+  text-align: left;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.settingsNav button:hover { background: #f5f6f2; color: #183d32; }
+.settingsNav button.activeTab { background: #e5f0e8; color: #183d32; font-weight: 600; }
+.settingsNav button:focus-visible { outline: 2px solid #347a59; outline-offset: 2px; }
+
+.panel {
+  min-height: 615px;
+  padding: 24px 23px 30px;
+  border: 1px solid #e3e7e1;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.panel > h2,
+.placeholder h2,
+.dataPanel h2 {
+  margin: 0;
+  color: #202923;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.form {
+  min-height: 526px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 34px 32px;
+  margin-top: 38px;
+}
+
+.form label {
+  display: grid;
+  gap: 10px;
+  color: #202923;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.form input {
+  width: 100%;
+  height: 45px;
+  padding: 0 14px;
+  border: 1px solid #d5dbd2;
+  border-radius: 9px;
+  background: white;
+  color: #202923;
+  font-size: 13px;
+  font-weight: 400;
+  outline: none;
+}
+
+.form input::placeholder { color: #7b857d; opacity: 1; }
+.form input:focus { border-color: #347a59; box-shadow: 0 0 0 3px #347a591f; }
+
+.info {
+  grid-column: 1 / -1;
+  margin: 27px 0 0;
+  color: #737d75;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.actions {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: auto;
+}
+
+.actions button { min-width: 143px; height: 44px; font-size: 13px; }
+.actions span { color: #34845a; font-size: 11px; }
+
+.placeholder {
+  max-width: 660px;
+  padding-top: 2px;
+}
+
+.placeholder p,
+.dataPanel > div > p {
+  max-width: 610px;
+  margin: 18px 0 0;
+  color: #737d75;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.dataPanel > :global(div) { margin-top: 20px; }
+.dataPanel .info { margin-top: 15px; }
+
+@media (max-width: 1000px) {
+  .layout { grid-template-columns: 200px minmax(0, 1fr); gap: 16px; }
+  .settingsNav { padding: 12px 8px; gap: 8px; }
+  .form { gap: 25px 18px; }
+}
+
+@media (max-width: 760px) {
+  .page { padding-top: 24px; }
+  .page > :global(.page-head) { margin-bottom: 22px; }
+  .page > :global(.page-head) h1 { font-size: 25px; }
+  .layout { grid-template-columns: 1fr; gap: 12px; }
+  .settingsNav { min-height: 0; flex-direction: row; overflow-x: auto; gap: 5px; padding: 8px; }
+  .settingsNav button { min-height: 40px; flex: none; padding: 0 12px; border-radius: 9px; font-size: 11px; }
+  .panel { min-height: 0; padding: 20px 16px; }
+  .panel > h2, .placeholder h2, .dataPanel h2 { font-size: 18px; }
+  .form { min-height: 0; gap: 20px 12px; margin-top: 25px; }
+  .form label { gap: 8px; font-size: 11px; }
+  .form input { height: 42px; padding: 0 10px; font-size: 12px; }
+  .info { margin-top: 5px; font-size: 10px; }
+  .actions { justify-content: space-between; gap: 8px; }
+  .actions button { min-width: 0; padding: 0 13px; font-size: 11px; }
+  .actions span { max-width: 55%; line-height: 1.4; }
+}
+
+@media (max-width: 420px) {
+  .form { grid-template-columns: 1fr; }
+  .info, .actions { grid-column: auto; }
+}

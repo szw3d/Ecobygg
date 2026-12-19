@@ -1,0 +1,75 @@
+.page {
+  padding-top: 32px;
+}
+
+.page > :global(.page-head) { margin-bottom: 36px; }
+.page > :global(.page-head) h1 { font-size: 32px; letter-spacing: -.7px; }
+.page > :global(.page-head) p { font-size: 14px; }
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.metrics > :global(.stat-card) {
+  min-width: 0;
+  min-height: 155px;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(25, 45, 33, .035);
+}
+
+.metrics :global(.stat-head) { font-size: 13px; }
+.metrics :global(.stat-icon) { width: 28px; height: 28px; border-radius: 7px; }
+.metrics :global(.stat-value) { margin-top: 15px; font-size: 35px; }
+.metrics :global(.stat-foot) { color: #34845a; font-size: 10px; line-height: 1.4; }
+
+.tableCard {
+  margin-top: 48px;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.tableCard + .tableCard { margin-top: 24px; }
+.tableCard :global(.table-top) { min-height: 67px; padding: 19px 22px; }
+.tableCard :global(.table-top h2) { font-size: 16px; }
+.tableCard :global(th) { padding: 12px 22px; background: #f8faf7; color: #737d75; font-size: 10px; font-weight: 500; letter-spacing: 0; text-transform: none; }
+.tableCard :global(td) { height: 57px; padding: 13px 22px; border-color: #e6e9e3; font-size: 11px; }
+.tableCard :global(td a) { color: #202923; }
+.tableCard :global(td a:hover) { color: #347a59; }
+
+.status { color: #34845a; font-size: 11px; }
+.needsCompletion { color: #a06b2c; }
+
+.note {
+  margin: 37px 0 0;
+  color: #737d75;
+  font-size: 10px;
+}
+
+.loading { margin-top: 48px; }
+
+@media (max-width: 1100px) {
+  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tableCard :global(th), .tableCard :global(td) { padding-left: 14px; padding-right: 14px; }
+}
+
+@media (max-width: 760px) {
+  .page { padding-top: 24px; }
+  .page > :global(.page-head) { margin-bottom: 22px; }
+  .page > :global(.page-head) h1 { font-size: 25px; }
+  .metrics { gap: 9px; }
+  .metrics > :global(.stat-card) { min-height: 125px; padding: 13px; }
+  .metrics :global(.stat-head) { font-size: 10px; }
+  .metrics :global(.stat-icon) { width: 23px; height: 23px; }
+  .metrics :global(.stat-value) { margin-top: 13px; font-size: 25px; }
+  .metrics :global(.stat-foot) { font-size: 9px; }
+  .tableCard { margin-top: 18px; }
+  .tableCard + .tableCard { margin-top: 14px; }
+  .tableCard :global(.table-top) { min-height: 55px; padding: 15px; }
+  .tableCard :global(.table-wrap) { overflow-x: auto; }
+  .tableCard :global(th), .tableCard :global(td) { padding: 12px; }
+  .note { margin-top: 22px; line-height: 1.5; }
+}

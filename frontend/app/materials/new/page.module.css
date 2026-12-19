@@ -1,0 +1,228 @@
+.entryPage {
+  padding-top: 32px;
+}
+
+.entryPage > :global(.page-head) {
+  margin-bottom: 36px;
+}
+
+.entryPage > :global(.page-head) h1 {
+  font-size: 32px;
+  letter-spacing: -.7px;
+}
+
+.entryPage > :global(.page-head) p { font-size: 14px; }
+
+.entryLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.formPanel {
+  min-height: 714px;
+  padding: 24px 23px 27px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: none;
+  border-radius: 14px;
+}
+
+.formHeader h2,
+.environmentPanel h2 {
+  margin: 0;
+  color: #202923;
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.formHeader > p {
+  margin: 11px 0 0;
+  color: #737d75;
+  font-size: 12px;
+}
+
+.projectSelect {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  gap: 12px;
+  margin-top: 13px;
+  color: #737d75;
+  font-size: 12px;
+}
+
+.projectSelect select,
+.field input,
+.field select {
+  width: 100%;
+  height: 45px;
+  min-width: 0;
+  padding: 0 14px;
+  border: 1px solid #d5dbd2;
+  border-radius: 9px;
+  background-color: #fff;
+  color: #202923;
+  font-size: 13px;
+  outline: none;
+}
+
+.field input::placeholder { color: #7b857d; opacity: 1; }
+
+.projectSelect select:focus,
+.field input:focus,
+.field select:focus {
+  border-color: #347a59;
+  box-shadow: 0 0 0 3px #347a591f;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 31px 32px;
+  margin-top: 37px;
+}
+
+.field {
+  min-width: 0;
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  color: #202923;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.typeField { grid-column: 1 / -1; }
+.typeField legend { margin-bottom: 10px; padding: 0; font-size: 12px; font-weight: 500; }
+
+.segmented {
+  min-height: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  border: 1px solid #e3e7e1;
+  border-radius: 15px;
+  background: #f5f6f2;
+}
+
+.segmented button {
+  min-height: 40px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #737d75;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.segmented button.selected {
+  background: #e5f0e8;
+  color: #183d32;
+  font-weight: 600;
+}
+
+.segmented button:focus-visible { outline: 2px solid #347a59; outline-offset: 1px; }
+
+.field small {
+  color: #737d75;
+  font-size: 10px;
+  line-height: 1.45;
+  font-weight: 400;
+}
+
+.factorField { grid-column: auto; }
+
+.factorNote {
+  margin: 31px 0 0;
+  color: #a06b2c;
+  font-size: 12px;
+}
+
+.factorNote small {
+  display: block;
+  margin-top: 7px;
+  color: #737d75;
+  font-size: 11px;
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 120px;
+  margin-top: auto;
+  padding-top: 32px;
+}
+
+.formActions button { min-width: 84px; height: 44px; font-size: 13px; }
+
+.environmentPanel {
+  min-height: 464px;
+  padding: 24px 23px;
+  border-color: #e0e8df;
+  border-radius: 14px;
+  background: #f2f7f2;
+  box-shadow: none;
+}
+
+.environmentPanel h2 { color: #183d32; }
+
+.environmentPanel dl {
+  display: grid;
+  gap: 37px;
+  margin: 35px 0 0;
+}
+
+.environmentPanel dl > div {
+  display: grid;
+  grid-template-columns: minmax(112px, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.environmentPanel dt { color: #737d75; font-size: 11px; }
+.environmentPanel dd { margin: 0; color: #202923; font-size: 12px; overflow-wrap: anywhere; }
+
+.result { margin-top: 58px; }
+.result h3 { margin: 0 0 13px; color: #183d32; font-size: 16px; font-weight: 600; }
+.result p { margin: 0; color: #737d75; font-size: 12px; line-height: 1.55; }
+.result small { display: block; margin-top: 12px; color: #737d75; font-size: 10px; line-height: 1.5; }
+
+.footnote {
+  margin: 32px 0 0;
+  color: #737d75;
+  font-size: 11px;
+}
+
+@media (max-width: 1100px) {
+  .entryLayout { grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr); gap: 16px; }
+  .formGrid { gap: 24px 18px; }
+  .formActions { gap: 55px; }
+  .environmentPanel { padding: 21px 17px; }
+  .environmentPanel dl > div { grid-template-columns: 1fr; gap: 6px; }
+}
+
+@media (max-width: 760px) {
+  .entryPage { padding-top: 24px; }
+  .entryPage > :global(.page-head) { margin-bottom: 22px; }
+  .entryPage > :global(.page-head) h1 { font-size: 25px; }
+  .entryLayout { grid-template-columns: 1fr; gap: 14px; }
+  .formPanel { min-height: 0; padding: 20px 16px; }
+  .formHeader h2, .environmentPanel h2 { font-size: 18px; }
+  .formGrid { gap: 21px 12px; margin-top: 28px; }
+  .field { font-size: 11px; gap: 8px; }
+  .field input, .field select { height: 42px; padding: 0 10px; font-size: 12px; }
+  .segmented { min-height: 44px; border-radius: 11px; }
+  .segmented button { min-height: 36px; font-size: 11px; }
+  .formActions { justify-content: space-between; gap: 10px; padding-top: 24px; }
+  .environmentPanel { min-height: 0; padding: 20px 16px; }
+  .environmentPanel dl { grid-template-columns: 1fr 1fr; gap: 18px 12px; margin-top: 24px; }
+  .environmentPanel dl > div { gap: 6px; }
+  .result { margin-top: 28px; }
+  .footnote { margin-top: 18px; line-height: 1.5; }
+}

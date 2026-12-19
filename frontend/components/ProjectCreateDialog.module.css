@@ -1,0 +1,134 @@
+.backdrop {
+  position: fixed;
+  z-index: 60;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  padding: 28px;
+  background: rgb(16 35 28 / 48%);
+  animation: fade-in .16s ease both;
+}
+
+.dialog {
+  width: min(580px, 100%);
+  max-height: min(850px, calc(100dvh - 56px));
+  overflow-y: auto;
+  border: 1px solid #e6e9e3;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 22px 65px rgb(20 35 27 / 22%);
+  animation: rise-in .2s ease both;
+}
+
+.editDialog { width: min(560px, 100%); }
+.editDialog .header { padding: 21px 24px 18px; }
+.editDialog .headingIcon { width: 38px; height: 38px; border-radius: 9px; }
+.editDialog .form { padding: 20px 24px 22px; }
+.editDialog .fields { gap: 17px 16px; }
+.editDialog .actions { margin-top: 21px; }
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 25px 27px 22px;
+  border-bottom: 1px solid #e9ece7;
+}
+
+.headingIcon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  place-items: center;
+  border-radius: 11px;
+  background: #e8f3eb;
+  color: #347a59;
+}
+
+.headingCopy { min-width: 0; padding-top: 1px; }
+.headingCopy h2 { margin: 0; color: #202923; font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -.35px; }
+.headingCopy p { margin: 7px 0 0; color: #737d75; font-size: 13px; line-height: 1.5; }
+
+.close {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  place-items: center;
+  margin: -4px -6px 0 auto;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #737d75;
+  cursor: pointer;
+}
+
+.close:hover { background: #f2f5f1; color: #202923; }
+.close:focus-visible { outline: 2px solid #347a59; outline-offset: 2px; }
+
+.form { padding: 23px 27px 25px; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 17px; }
+.field { display: grid; min-width: 0; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; color: #27322b; font-size: 12px; font-weight: 600; }
+.field > span[aria-hidden="true"] { color: #737d75; }
+.field small { color: #929b93; font-size: 10px; font-weight: 400; }
+.full { grid-column: 1 / -1; }
+
+.field input,
+.field textarea,
+.field select {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #d5dbd2;
+  border-radius: 8px;
+  outline: 0;
+  background: #fff;
+  color: #202923;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+
+.field input,
+.field select { height: 44px; padding: 0 12px; }
+.field textarea { min-height: 84px; padding: 11px 12px; resize: vertical; line-height: 1.5; }
+.field input::placeholder,
+.field textarea::placeholder { color: #929b93; opacity: 1; }
+.field input:hover,
+.field textarea:hover,
+.field select:hover { border-color: #b7c1b8; }
+.field input:focus-visible,
+.field textarea:focus-visible,
+.field select:focus-visible { border-color: #347a59; box-shadow: 0 0 0 3px rgb(52 122 89 / 14%); }
+
+.error { margin-top: 18px; padding: 12px 14px; border: 1px solid #efc5c2; border-radius: 8px; background: #fbeceb; color: #8f3935; font-size: 12px; line-height: 1.5; }
+.actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 26px; padding-top: 19px; border-top: 1px solid #e9ece7; }
+.actions button { min-width: 112px; height: 42px; }
+.actions button:disabled { cursor: wait; opacity: .7; }
+
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rise-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 560px) {
+  .backdrop { align-items: end; padding: 12px; }
+  .dialog { width: 100%; max-height: calc(100dvh - 24px); border-radius: 16px 16px 12px 12px; }
+  .editDialog .header { padding: 20px 18px 17px; }
+  .editDialog .form { padding: 19px 18px 18px; }
+  .header { gap: 11px; padding: 20px 18px 17px; }
+  .headingIcon { width: 38px; height: 38px; }
+  .headingCopy h2 { font-size: 19px; }
+  .headingCopy p { font-size: 12px; }
+  .form { padding: 19px 18px 18px; }
+  .fields { grid-template-columns: 1fr; gap: 16px; }
+  .full { grid-column: auto; }
+  .actions { margin-top: 21px; padding-top: 16px; }
+  .actions button { flex: 1; min-width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop, .dialog { animation: none; }
+  .field input, .field textarea, .field select { transition: none; }
+}

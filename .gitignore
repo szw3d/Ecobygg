@@ -4,6 +4,8 @@
 **/obj/
 **/artifacts/
 /.build/
+**/.build/
+**/obj-check/
 **/ecobygg.db
 *.user
 *.suo
