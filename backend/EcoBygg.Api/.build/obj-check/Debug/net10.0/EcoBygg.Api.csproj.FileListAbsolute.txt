@@ -1,7 +1,0 @@
-C:\Users\wiktor.gajewski\Desktop\Ecobygg\backend\EcoBygg.Api\.build\obj-check\Debug\net10.0\EcoBygg.Api.csproj.AssemblyReference.cache
-C:\Users\wiktor.gajewski\Desktop\Ecobygg\backend\EcoBygg.Api\.build\obj-check\Debug\net10.0\rpswa.dswa.cache.json
-C:\Users\wiktor.gajewski\Desktop\Ecobygg\backend\EcoBygg.Api\.build\obj-check\Debug\net10.0\EcoBygg.Api.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\wiktor.gajewski\Desktop\Ecobygg\backend\EcoBygg.Api\.build\obj-check\Debug\net10.0\EcoBygg.Api.AssemblyInfoInputs.cache
-C:\Users\wiktor.gajewski\Desktop\Ecobygg\backend\EcoBygg.Api\.build\obj-check\Debug\net10.0\EcoBygg.Api.AssemblyInfo.cs
-C:\Users\wiktor.gajewski\Desktop\Ecobygg\backend\EcoBygg.Api\.build\obj-check\Debug\net10.0\EcoBygg.Api.csproj.CoreCompileInputs.cache
-C:\Users\wiktor.gajewski\Desktop\Ecobygg\backend\EcoBygg.Api\.build\obj-check\Debug\net10.0\EcoBygg.Api.MvcApplicationPartsAssemblyInfo.cache
