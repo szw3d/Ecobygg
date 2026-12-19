@@ -1,0 +1,6 @@
+@EcoBygg.Api_HostAddress = http://localhost:5258
+
+GET {{EcoBygg.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
